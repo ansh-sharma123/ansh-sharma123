@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"In the middle of every difficulty lies opportunity."</i> — **Albert Einstein**
+> <i>"Your second brain multiplies your first."</i> — **Anonymous**
 <!-- QUOTE_END -->
 
 </div>
