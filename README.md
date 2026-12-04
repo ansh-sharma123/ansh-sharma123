@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"Your second brain multiplies your first."</i> — **Anonymous**
+> <i>"Experience is simply the name we give our mistakes."</i> — **Oscar Wilde**
 <!-- QUOTE_END -->
 
 </div>
