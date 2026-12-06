@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"Talk is cheap. Show me the code."</i> — **Linus Torvalds**
+> <i>"It always seems impossible until it's done."</i> — **Nelson Mandela**
 <!-- QUOTE_END -->
 
 </div>
