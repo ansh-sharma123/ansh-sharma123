@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"Programs must be written for people to read, and only incidentally for machines to execute."</i> — **Harold Abelson**
+> <i>"The function of good software is to make the complex appear to be simple."</i> — **Grady Booch**
 <!-- QUOTE_END -->
 
 </div>
