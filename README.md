@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"An investment in knowledge pays the best interest."</i> — **Benjamin Franklin**
+> <i>"Be the change you wish to see in the world."</i> — **Mahatma Gandhi**
 <!-- QUOTE_END -->
 
 </div>
