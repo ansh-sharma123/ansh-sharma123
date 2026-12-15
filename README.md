@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"There is no patch for human stupidity."</i> — **Kevin Mitnick**
+> <i>"A second brain is the digital extension of your mind — capture, connect, and create effortlessly."</i> — **Tiago Forte**
 <!-- QUOTE_END -->
 
 </div>
