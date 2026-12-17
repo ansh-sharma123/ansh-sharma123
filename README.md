@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"The secret of getting ahead is getting started."</i> — **Mark Twain**
+> <i>"With great power comes great responsibility."</i> — **Stan Lee**
 <!-- QUOTE_END -->
 
 </div>
