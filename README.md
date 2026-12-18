@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"With great power comes great responsibility."</i> — **Stan Lee**
+> <i>"The mind is not a vessel to be filled, but a fire to be kindled."</i> — **Plutarch**
 <!-- QUOTE_END -->
 
 </div>
