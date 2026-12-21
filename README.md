@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"Innovation distinguishes between a leader and a follower."</i> — **Steve Jobs**
+> <i>"Simplicity is the soul of efficiency."</i> — **Austin Freeman**
 <!-- QUOTE_END -->
 
 </div>
