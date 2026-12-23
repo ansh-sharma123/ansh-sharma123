@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"The question of whether a computer can think is no more interesting than the question of whether a submarine can swim."</i> — **Edsger W. Dijkstra**
+> <i>"One machine can do the work of fifty ordinary men. No machine can do the work of one extraordinary man."</i> — **Elbert Hubbard**
 <!-- QUOTE_END -->
 
 </div>
