@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"One machine can do the work of fifty ordinary men. No machine can do the work of one extraordinary man."</i> — **Elbert Hubbard**
+> <i>"AI is probably the most important thing humanity has ever worked on."</i> — **Sundar Pichai**
 <!-- QUOTE_END -->
 
 </div>
