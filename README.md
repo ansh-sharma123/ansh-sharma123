@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"Programs must be written for people to read, and only incidentally for machines to execute."</i> — **Harold Abelson**
+> <i>"The advance of technology is based on making it fit in so that you don't really even notice it, so it's part of everyday life."</i> — **Bill Gates**
 <!-- QUOTE_END -->
 
 </div>
