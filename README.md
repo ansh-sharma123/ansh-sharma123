@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"The advance of technology is based on making it fit in so that you don't really even notice it, so it's part of everyday life."</i> — **Bill Gates**
+> <i>"The more I learn, the more I realize how much I don't know."</i> — **Albert Einstein**
 <!-- QUOTE_END -->
 
 </div>
