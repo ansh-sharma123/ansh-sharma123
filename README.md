@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"The more I learn, the more I realize how much I don't know."</i> — **Albert Einstein**
+> <i>"Success is not final, failure is not fatal: it is the courage to continue that counts."</i> — **Winston Churchill**
 <!-- QUOTE_END -->
 
 </div>
