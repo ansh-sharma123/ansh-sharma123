@@ -470,7 +470,7 @@ An AI-powered second brain that extends your memory and thinking. Capture ideas,
 <br/><br/>
 
 <!-- QUOTE_START -->
-> <i>"Success is not final, failure is not fatal: it is the courage to continue that counts."</i> — **Winston Churchill**
+> <i>"Simplicity is the soul of efficiency."</i> — **Austin Freeman**
 <!-- QUOTE_END -->
 
 </div>
